@@ -22,4 +22,4 @@
 
 # Schedule Page
 ***
-
+Link to the [Schedule Page](https://github.com/users/rcmb/projects/1/views/1)
