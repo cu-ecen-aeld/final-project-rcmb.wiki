@@ -8,6 +8,8 @@ This project uses a float based design. The float will be introduced into the ta
 
 The monitor will be built using a Raspberry Pi SBC and a sensor hat. Power can be supplied either through PoE or via an insulated DC power cable inserted into the steel tube. Placing the monitor compute at the site of the sensors will allow any compensation and calculation to be performed closer to the monitored environment. A remote monitoring station can provide actionable metrics or trigger a response system.
 
+
+
 # Target Build System
 # Hardware Platform
 # Open Source Projects Used
