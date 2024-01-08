@@ -41,6 +41,8 @@ Additionally the C library provided by Sparkfun for the MPL3115A2 was used as a 
 
 * [SparkFunMPL3115A2.cpp](https://github.com/sparkfun/MPL3115A2_Breakout/blob/V_H1.1_L1.2.0/Libraries/Arduino/src/SparkFunMPL3115A2.cpp)
 
+Library to format JSON messages
+
 * [cJSON](https://github.com/DaveGamble/cJSON/blob/master/cJSON.c)
 # Previously Discussed Content
 
