@@ -35,12 +35,13 @@ The sense board plugs on to the Raspberry Pi 2, making it easy to bring up the p
 
 The original drivers provided by the board manufacturer does not work well and is dependent on the bcm2835 library and breaks the GPL license. Instead the below open source driver was used as a reference for development. 
 
-* [rpi-mems-sensor] (https://github.com/larsch/rpi-mems-sensor)
+* [rpi-mems-sensor](https://github.com/larsch/rpi-mems-sensor)
 
 Additionally the C library provided by Sparkfun for the MPL3115A2 was used as a reference.
 
 * [SparkFunMPL3115A2.cpp](https://github.com/sparkfun/MPL3115A2_Breakout/blob/V_H1.1_L1.2.0/Libraries/Arduino/src/SparkFunMPL3115A2.cpp)
 
+* [cJSON](https://github.com/DaveGamble/cJSON/blob/master/cJSON.c)
 # Previously Discussed Content
 
 * Custom embedded Linux image creation using Buildroot for a Qemu target
