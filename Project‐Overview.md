@@ -59,7 +59,12 @@ Library to format JSON messages
 
 # Shared Material
 
-No shared material
+Scripts from the Buildroot assignment used after modification
+
+* build.sh
+* shared.sh
+* save-config.sh
+* clean.sh
 
 # Source Code Organization
 
