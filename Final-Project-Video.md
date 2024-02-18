@@ -1,5 +1,5 @@
 # Overview
-This page provides and overview of the AESD final project.
+This page provides an overview of the AESD final project.
 
 # Video Outline
 See https://www.youtube.com/watch?v=zrlXwkhglBE
